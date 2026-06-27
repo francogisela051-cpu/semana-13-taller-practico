@@ -4,8 +4,8 @@ Completa esta bitácora mientras trabajas.
 
 ## Datos generales
 
-- Nombre: 
-- Fecha: 29 de mayo de 2026
+- Nombre: Gisela Franco cañaveral 
+- Fecha: 27 junio 2026
 - Actividad: Semana 13 - Taller práctico de validación de formularios, integridad de datos y UX
 - Integrantes, si aplica: Trabajo individual
 
